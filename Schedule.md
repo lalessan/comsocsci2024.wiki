@@ -19,4 +19,4 @@
 | apr 17      | Lecture 9                   | Presentations              | Apr           |      Wed       |
 | apr 24      | Project Assignment B        |Independent Preparation Work| Apr           |      Wed       |
 | may 1       | Project Assignment B        |Independent Preparation Work| May           |      Wed       |
-| may 10      | Project Assignment B        | Assignment Due             | May           |      Fri       |
+| may 8      | Project Assignment B        | Assignment Due             | May           |      Fri       |
