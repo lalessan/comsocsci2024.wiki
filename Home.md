@@ -24,3 +24,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
  [Week 3: Data 2 - Gathering Data Part 2 + Data Viz](https://nbviewer.org/github/lalessan/comsocsci2024/blob/main/lectures/Week3.ipynb?flash_cache=True) This week is divided in two parts. First, we will finalize the data collection and generate the final dataset that we will use for the rest of the course. Then, we will talk about how to effectively use _data visualization_ techniques as a tool to analyse empirical data. We will focus on visualizing highly heterogeneous data, with values that spans several orders of magnitude and include many extreme values. 
 
   * __Reading__: There is no reading this week.   
+
+
+[Week 4: Introduction to Network Science]
+ * __Reading__: [Chapters 1 and 2 of the Network Science book](http://networksciencebook.com/chapter/1)
